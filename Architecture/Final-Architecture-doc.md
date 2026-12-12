@@ -5,7 +5,7 @@ Express.js, MongoDB, Redis, MinIO, BullMQ, and Socket.io**. It supports
 authenticated file and folder management, private object storage,
 asynchronous file processing, and real-time status updates.
 
-![File Server High-Level Design](https://github.com/user-attachments/assets/d5ec9239-102f-41ea-9c37-e5f3a133a723)
+![File Server High-Level Design](https://raw.githubusercontent.com/krishsingh120/ExecHub-HLD-Image/refs/heads/main/File-Server-HLD.png)
 
 ## Table of Contents
 
